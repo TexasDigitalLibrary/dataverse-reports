@@ -1116,17 +1116,17 @@ dev = ["pytest", "setuptools"]
 
 [[package]]
 name = "xlsxwriter"
-version = "3.3.4"
+version = "3.3.5"
 description = "A Python module for creating Excel XLSX files."
 optional = false
 python-versions = ">=3.8"
 groups = ["main"]
 files = [
-    {file = "xlsxwriter-3.3.4-py3-none-any.whl", hash = "sha256:da62fecb24fdd0f003c874c86109b9e1245ae89533052745ab85a085eb2b04d7"},
-    {file = "xlsxwriter-3.3.4.tar.gz", hash = "sha256:3512f4210622d4040e0f2882e2caf7263a3fd8be876704304314f0e275377fea"},
+    {file = "xlsxwriter-3.3.5-py3-none-any.whl", hash = "sha256:655bd84020f3edbff5b5b6bd188d0b9865064c999aafccdae63e44d3f9dadf7e"},
+    {file = "xlsxwriter-3.3.5.tar.gz", hash = "sha256:428f41ab403564b0c4572112aa1f6ff92bbe2a4a75eb2f18e4e631b8d3645808"},
 ]
 
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "cfa8ea5d21508e4a69618774659c310a4fc932e2456596a73ff118ed7bc6c9e8"
+content-hash = "0c7f2994eb0f69d0720546b26e53198829e98f24564a3d2b337c42d578811353"
